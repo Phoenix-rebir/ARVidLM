@@ -1,0 +1,5 @@
+--2025-05-25 14:28:15--  https://cdn-lfs.hf-mirror.com/repos/06/8a/068a53f876f30127ce9124abba484feadf555f20e8fb4fb528a228d7524d584f/6aac683f899159946bc4ca15228bb7016f3cbb1a2c51f365cba0b23923f344da?response-content-disposition=attachment%3B+filename*%3DUTF-8%27%27open_clip_pytorch_model.bin%3B+filename%3D%22open_clip_pytorch_model.bin%22%3B
+Connecting to 10.133.34.113:3128... connected.
+Proxy request sent, awaiting response... 403 Forbidden
+2025-05-25 14:28:15 ERROR 403: Forbidden.
+

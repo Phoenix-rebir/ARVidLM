@@ -1,0 +1,16 @@
+*.pth
+*.pt
+*.tar
+*.zip
+*.log
+output/
+outputdir/
+.conda/
+.hypothesis/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+train.json
+val.json
+.ipynb_checkpoints/

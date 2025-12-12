@@ -1,0 +1,24 @@
+export PYTHONPATH=.
+python -m train.adversarial_training_blip2 \
+    --clip_model_name "ViT-g-14" \
+    --pretrained "/desay2PB/ct/dev/tandy/RobustVLM/eva_vit_g.pth" \
+    --dataset imagenet \
+    --imagenet_root "/desay2PB/ct/dev/tandy/imagenet" \
+    --output_dir "/output/blip2_vicuna_instruct_robust" \
+    --steps 10000 \
+    --warmup 500 \
+    --batch_size 16 \
+    --lr 1e-6 \
+    --wd 1e-4 \
+    --attack pgd \
+    --inner_loss l2 \
+    --loss l2 \
+    --eps 4 \
+    --iterations_adv 5 \
+    --wandb False \
+    --experiment_name "MALMM" \
+    --overwrite True \
+    --log_freq 100 \
+    --eval_freq 500 \
+    --save_checkpoints True \
+    --devices "0"

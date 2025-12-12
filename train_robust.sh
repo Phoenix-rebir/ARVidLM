@@ -1,0 +1,24 @@
+
+python -m train.adversarial_training_clip \
+    --clip_model_name "ViT-g-14" \
+    --pretrained "/desay2PB/ct/dev/johntime/RobustVLM/extracted_ma_lmm_visual_parts.pth" \
+    --dataset imagenet \
+    --imagenet_root "/desay2PB/ct/dev/johntime/" \
+    --output_dir "/output" \
+    --steps 10000 \
+    --warmup 500 \
+    --batch_size 2 \
+    --lr 1e-6 \
+    --wd 1e-4 \
+    --attack pgd \
+    --inner_loss l2 \
+    --loss l2 \
+    --eps 4 \
+    --iterations_adv 5 \
+    --wandb False \
+    --experiment_name "MALMM" \
+    --overwrite True \
+    --log_freq 100 \
+    --eval_freq 500 \
+    --save_checkpoints True \
+    --devices "0"
